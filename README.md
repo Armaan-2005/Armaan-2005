@@ -47,18 +47,18 @@ Projects below link to repositories I have shared. The summaries focus on the co
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>☁️ Two-Tier AWS Application</h3>
-      <p>Terraform-based AWS infrastructure with a web tier and a managed database tier.</p>
-      <ul>
-        <li>EC2 instances running Apache2 and serving an HTML page</li>
-        <li>Application Load Balancer and target group</li>
-        <li>Amazon RDS</li>
-        <li>VPC, subnets, and security groups</li>
-        <li>S3 remote backend for Terraform state</li>
-        <li>Jenkins pipeline for Terraform operations</li>
-      </ul>
-      <a href="https://github.com/Armaan-2005/2-tier-application"><strong>View repository →</strong></a>
-    </td>
+  <h3>☁️ Three-Tier AWS Application</h3>
+  <p>Terraform-based AWS infrastructure featuring a load balancing tier, web/application tier, and managed database tier.</p>
+  <ul>
+    <li>Application Load Balancer for distributing incoming traffic</li>
+    <li>EC2 instances running Apache2 and serving an HTML page</li>
+    <li>Amazon RDS for managed database services</li>
+    <li>VPC, subnets, and security groups</li>
+    <li>S3 remote backend for Terraform state</li>
+    <li>Jenkins pipeline for Terraform operations</li>
+  </ul>
+  <a href="https://github.com/Armaan-2005/2-tier-application"><strong>View repository →</strong></a>
+</td>
     <td width="50%" valign="top">
       <h3>🐳 Website Automation</h3>
       <p>Website deployment and infrastructure automation using Docker, Terraform, Jenkins, and AWS.</p>
