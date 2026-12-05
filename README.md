@@ -26,7 +26,7 @@ I build hands-on projects around cloud infrastructure, automation, containers, a
 
 ## 👨‍💻 About Me
 
-- **2026 BCA Undergraduate**
+**2026 BCA Undergraduate**
 - ☁️ Focused on **AWS, Terraform, CI/CD, Docker, and Linux**.
 - 🛠️ Build and document hands-on projects involving cloud infrastructure and deployment workflows.
 - 📦 Practise container image builds and publishing with Docker and Docker Hub.
@@ -53,7 +53,6 @@ Projects below link to repositories I have shared. The summaries focus on the co
     <li>Two Instances serving their purpose as Monitoring server and Target Server.</li>
     <li>Monitoring Instances uses prometheus & grafana for gathering and displaying data.</li>
     <li>Target Instance running Node Exporter and Nginx to expose metrics.</li>
-    <li>VPC, subnets, and security groups with specific ports for applications</li>
     <li>S3 remote backend for Terraform state</li>
     <li>Jenkins pipeline for Terraform operations</li>
   </ul>
