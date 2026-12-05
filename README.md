@@ -98,7 +98,19 @@ Projects below link to repositories I have shared. The summaries focus on the co
       <a href="https://github.com/Armaan-2005/Image-Resizer-Automation"><strong>View repository →</strong></a>
     </td>
     </tr>
-<tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏗️ AWS Infrastructure Automation using IaaC tools</h3>
+      <p>Created a single command execution for automating AWS infrastructure</p>
+      <ul>
+        <li>Featuring AWS - VPC, EC2, ALB, ASG services </li>
+        <li>Interconnected with each other for High Availability and Scalability</li>
+        <li>EC2 instances running Nginx web servers for webpages.</li>
+        <li>S3 remote backend for remote Terraform state file.</li>
+        <li>Updated with Jenkins CI/CD pipelines for automatic testing and deployments.</li>
+      </ul>
+      <a href="https://github.com/Armaan-2005/Smarty---AI-Voice-Assistant"><strong>View repository →</strong></a>
+    </td>
     <td width="50%" valign="top">
       <h3>🤖 Smarty — AI Voice Assistant</h3>
       <p>Python desktop voice assistant combining speech interaction, a local AI model, and desktop automation.</p>
@@ -126,6 +138,8 @@ Projects below link to repositories I have shared. The summaries focus on the co
 - **Serverless automation:** S3 event-driven Lambda workflows and Python image processing.
 - **CI/CD automation:** Jenkins pipeline stages for Terraform and Docker workflows.
 - **Containerization:** Docker image builds and publishing to Docker Hub.
+- **Monitoring:** Storing and Visualizing Metrics using Prometheus and Grafana.
+- **Orchestration:** Kubernetes deployments and pod managements using Images.
 - **Web hosting:** Serving HTML with Apache2 or Nginx.
 - **Python application development:** Speech recognition, text-to-speech, local AI integration, and Pillow-based image processing.
 
