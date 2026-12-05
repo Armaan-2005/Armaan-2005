@@ -198,15 +198,6 @@ Projects below link to repositories I have shared. The summaries focus on the co
 
 ---
 
-## 📈 GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Armaan-2005&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Armaan-2005&layout=compact&hide_border=true" alt="Most used languages"/>
-</div>
-
----
-
 ## 📬 Connect With Me
 
 <p>
