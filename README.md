@@ -2,9 +2,9 @@
 
 # Hi, I'm Mohammed Armaan Bakshi 👋
 
-### DevOps Trainer | AWS Cloud | Terraform | CI/CD
+### AWS DevOps Engineer | AWS Cloud | Terraform | CI/CD | Monitoring
 
-I build hands-on projects around cloud infrastructure, automation, containers, and Python applications.
+I build hands-on projects around cloud infrastructure, automation, containers, and Python scripts.
 
 <p>
   <a href="https://github.com/Armaan-2005">
@@ -26,6 +26,7 @@ I build hands-on projects around cloud infrastructure, automation, containers, a
 
 ## 👨‍💻 About Me
 
+- **2026 BCA Undergraduate**
 - ☁️ Focused on **AWS, Terraform, CI/CD, Docker, and Linux**.
 - 🛠️ Build and document hands-on projects involving cloud infrastructure and deployment workflows.
 - 📦 Practise container image builds and publishing with Docker and Docker Hub.
@@ -173,6 +174,9 @@ Projects below link to repositories I have shared. The summaries focus on the co
 
 ## 📜 Certifications
 
+- Amazon - AWS Cloud Practitioner Fundamentals
+- Persevex LLP - AWS Cloud Internship Completion
+- Qtree Technologies - AWS Devops Course Completion
 - SWAYAM–NPTEL — Cloud Computing
 - SWAYAM–NPTEL — Data Science in Python
 - SWAYAM–NPTEL — Data Mining
