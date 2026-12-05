@@ -1,529 +1,211 @@
-::: {align="center"}
-# Mohammed Armaan Bakshi
+<div align="center">
 
-### AWS Cloud & DevOps Trainer \| Aspiring DevOps Engineer
+# Hi, I'm Mohammed Armaan Bakshi 👋
 
-Building practical projects in AWS cloud infrastructure, Infrastructure
-as Code, CI/CD automation, containers, and monitoring.
+### DevOps Trainer | AWS Cloud | Terraform | CI/CD
 
-```{=html}
+I build hands-on projects around cloud infrastructure, automation, containers, and Python applications.
+
 <p>
-```
-`<a href="https://github.com/Armaan-2005">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-Armaan--2005-181717?style=for-the-badge&logo=github" alt="GitHub"/>`{=html}
-`</a>`{=html} `<a href="mailto:mohammedarmaanbakshi@gmail.com">`{=html}
-`<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>`{=html}
-`</a>`{=html}
-`<a href="https://www.linkedin.com/in/mohammed-armaan-bakshi-83429836b/">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>`{=html}
-`</a>`{=html}
-```{=html}
+  <a href="https://github.com/Armaan-2005">
+    <img src="https://img.shields.io/badge/GitHub-Armaan--2005-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="mailto:mohammedarmaanbakshi@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/mohammed-armaan-bakshi-83429836b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
-```
-`<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=AWS+Infrastructure+with+Terraform;Jenkins+and+CI%2FCD+Automation;Docker+and+Containerization;Prometheus+and+Grafana+Monitoring;Python+and+Serverless+Automation" alt="Areas of focus"/>`{=html}
-:::
 
-------------------------------------------------------------------------
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=AWS+Infrastructure+with+Terraform;Jenkins+and+CI%2FCD+Automation;Docker+and+Containerization;Python+Serverless+Automation;Learning+Kubernetes+and+Cloud+Native+Tools" alt="Areas of focus"/>
 
-## About Me
+</div>
 
-I am an AWS Cloud and DevOps Trainer with a Bachelor of Computer
-Applications background and hands-on experience building cloud and
-automation projects.
+---
 
--   Working with AWS, Terraform, Jenkins, Docker, Linux, and CI/CD
-    workflows.
--   Building and documenting practical projects involving cloud
-    infrastructure, deployment automation, and monitoring.
--   Teaching cloud and DevOps concepts through hands-on exercises and
-    troubleshooting scenarios.
--   Exploring Kubernetes, Ansible, and cloud-native tooling to
-    strengthen my infrastructure automation skills.
--   Interested in entry-level DevOps Engineer, Cloud Engineer, and Cloud
-    Operations opportunities.
+## 👨‍💻 About Me
 
-**Location:** Gudalur, Tamil Nadu, India\
-**Email:** <mohammedarmaanbakshi@gmail.com>\
-**GitHub:** [Armaan-2005](https://github.com/Armaan-2005)
+- ☁️ Focused on **AWS, Terraform, CI/CD, Docker, and Linux**.
+- 🛠️ Build and document hands-on projects involving cloud infrastructure and deployment workflows.
+- 📦 Practise container image builds and publishing with Docker and Docker Hub.
+- 🐍 Develop Python projects, including an AI voice assistant and AWS image-processing automation.
+- 📊 Explore infrastructure monitoring with Prometheus, Grafana, and AWS CloudWatch.
+- ☸️ Currently learning **Kubernetes and Helm**.
+- 🎯 Working toward a DevOps Engineer role by strengthening practical cloud and automation skills.
 
-------------------------------------------------------------------------
+📍 Coimbatore, Tamil Nadu, India  
+📧 [mohammedarmaanbakshi@gmail.com](mailto:mohammedarmaanbakshi@gmail.com)
 
-## Projects
+---
 
-The projects below link to repositories I have shared. Descriptions
-focus on the technologies and workflows implemented.
+## 🚀 Projects I've Built
 
-```{=html}
+Projects below link to repositories I have shared. The summaries focus on the components and workflows used—without claiming production-scale deployments or invented outcomes.
+
 <table>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-Monitoring Stack Automation on AWS
-```{=html}
-</h3>
-```
-```{=html}
-<p>
-```
-Terraform-based AWS infrastructure for monitoring EC2 instances with
-Prometheus and Grafana.
-```{=html}
-</p>
-```
-```{=html}
-<ul>
-```
-```{=html}
-<li>
-```
-Two EC2 instances: a target server and a monitoring server
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-Prometheus collects and stores target-instance metrics
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-Grafana displays metrics through dashboards
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-VPC, subnets, and security groups provisioned with Terraform
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-S3 remote backend for Terraform state
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-Jenkins pipeline for Terraform operations
-```{=html}
-</li>
-```
-```{=html}
-</ul>
-```
-`<a href="https://github.com/Armaan-2005/Monitoring-Stack-Automation-AWS">`{=html}`<strong>`{=html}View
-repository`</strong>`{=html}`</a>`{=html}
-```{=html}
+  <tr>
+    <td width="50%" valign="top">
+  <h3>🖥️ Monitoring Stack for AWS Infrastructure</h3>
+  <p>Terraform-based AWS infrastructure for Monitoring using Prometheus and Grafana.</p>
+  <ul>
+    <li>Two Instances serving their purpose as Monitoring server and Target Server.</li>
+    <li>Monitoring Instances uses prometheus & grafana for gathering and displaying data.</li>
+    <li>Target Instance running Node Exporter and Nginx to expose metrics.</li>
+    <li>VPC, subnets, and security groups with specific ports for applications</li>
+    <li>S3 remote backend for Terraform state</li>
+    <li>Jenkins pipeline for Terraform operations</li>
+  </ul>
+  <a href="https://github.com/Armaan-2005/2-tier-application"><strong>View repository →</strong></a>
 </td>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-Three-Tier AWS Application
-```{=html}
-</h3>
-```
-```{=html}
-<p>
-```
-Terraform-based AWS infrastructure featuring load balancing, an EC2
-application tier, and a managed database tier.
-```{=html}
-</p>
-```
-```{=html}
-<ul>
-```
-```{=html}
-<li>
-```
-Application Load Balancer for incoming traffic
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-EC2 instances running Apache2 and serving an HTML page
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-Amazon RDS for managed database services
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-VPC, subnets, and security groups
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-S3 remote backend for Terraform state
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-Jenkins pipeline for Terraform operations
-```{=html}
-</li>
-```
-```{=html}
-</ul>
-```
-`<a href="https://github.com/Armaan-2005/2-tier-application">`{=html}`<strong>`{=html}View
-repository`</strong>`{=html}`</a>`{=html}
-```{=html}
+    <td width="50%" valign="top">
+  <h3>☁️ Three-Tier AWS Application</h3>
+  <p>Terraform-based AWS infrastructure featuring a load balancing tier, web/application tier, and managed database tier.</p>
+  <ul>
+    <li>Application Load Balancer for distributing incoming traffic</li>
+    <li>EC2 instances running Apache2 and serving an HTML page</li>
+    <li>Amazon RDS for managed database services</li>
+    <li>VPC, subnets, and security groups</li>
+    <li>S3 remote backend for Terraform state</li>
+    <li>Jenkins pipeline for Terraform operations</li>
+  </ul>
+  <a href="https://github.com/Armaan-2005/2-tier-application"><strong>View repository →</strong></a>
 </td>
-```
-```{=html}
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-Website Automation
-```{=html}
-</h3>
-```
-```{=html}
-<p>
-```
-Website deployment and infrastructure automation using Docker,
-Terraform, Jenkins, and AWS.
-```{=html}
-</p>
-```
-```{=html}
-<ul>
-```
-```{=html}
-<li>
-```
-HTML website served by Nginx in a Docker container
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-Docker image build and push to Docker Hub
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-AWS EC2 infrastructure
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-S3 backend for Terraform state
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-CloudWatch monitoring configuration
-```{=html}
-</li>
-```
-```{=html}
-</ul>
-```
-`<a href="https://github.com/Armaan-2005/Website-Automation">`{=html}`<strong>`{=html}View
-repository`</strong>`{=html}`</a>`{=html}
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-Image Resizer Automation
-```{=html}
-</h3>
-```
-```{=html}
-<p>
-```
-Event-driven image processing workflow using AWS S3, Lambda, Python, and
-Pillow.
-```{=html}
-</p>
-```
-```{=html}
-<ul>
-```
-```{=html}
-<li>
-```
-Source S3 bucket receives image uploads
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-S3 event triggers an AWS Lambda function
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-Python function uses Pillow to resize images
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-Destination S3 bucket stores processed output
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-Lambda dependency layer and Terraform infrastructure
-```{=html}
-</li>
-```
-```{=html}
-</ul>
-```
-`<a href="https://github.com/Armaan-2005/Image-Resizer-Automation">`{=html}`<strong>`{=html}View
-repository`</strong>`{=html}`</a>`{=html}
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
+    <td width="50%" valign="top">
+      <h3>🐳 Website Automation</h3>
+      <p>Website deployment and infrastructure automation using Docker, Terraform, Jenkins, and AWS.</p>
+      <ul>
+        <li>HTML website served by Nginx in a Docker container</li>
+        <li>Docker image build and push to Docker Hub</li>
+        <li>AWS EC2 infrastructure</li>
+        <li>S3 backend for Terraform state</li>
+        <li>CloudWatch monitoring configuration</li>
+      </ul>
+      <a href="https://github.com/Armaan-2005/Website-Automation"><strong>View repository →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖼️ Image Resizer Automation</h3>
+      <p>Event-driven image processing workflow using AWS S3, Lambda, Python, and Pillow.</p>
+      <ul>
+        <li>Source S3 bucket receives image uploads</li>
+        <li>S3 event triggers AWS Lambda</li>
+        <li>Python function uses Pillow to resize images</li>
+        <li>Destination S3 bucket stores processed output</li>
+        <li>Lambda dependency layer and Terraform infrastructure</li>
+      </ul>
+      <a href="https://github.com/Armaan-2005/Image-Resizer-Automation"><strong>View repository →</strong></a>
+    </td>
+    </tr>
 <tr>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-Smarty --- AI Voice Assistant
-```{=html}
-</h3>
-```
-```{=html}
-<p>
-```
-Python desktop voice assistant combining speech interaction, a local AI
-model, and desktop automation.
-```{=html}
-</p>
-```
-```{=html}
-<ul>
-```
-```{=html}
-<li>
-```
-Speech recognition and text-to-speech
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-Ollama with a configured Gemma model
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-Website and media shortcuts
-```{=html}
-</li>
-```
-```{=html}
-<li>
-```
-System status and desktop actions
-```{=html}
-</li>
-```
-```{=html}
-</ul>
-```
-`<a href="https://github.com/Armaan-2005/Smarty---AI-Voice-Assistant">`{=html}`<strong>`{=html}View
-repository`</strong>`{=html}`</a>`{=html}
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-More Projects
-```{=html}
-</h3>
-```
-```{=html}
-<p>
-```
-Explore my GitHub repositories for additional infrastructure,
-automation, and learning projects.
-```{=html}
-</p>
-```
-`<a href="https://github.com/Armaan-2005?tab=repositories">`{=html}`<strong>`{=html}Explore
-all repositories`</strong>`{=html}`</a>`{=html}
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
+    <td width="50%" valign="top">
+      <h3>🤖 Smarty — AI Voice Assistant</h3>
+      <p>Python desktop voice assistant combining speech interaction, a local AI model, and desktop automation.</p>
+      <ul>
+        <li>Speech recognition and text-to-speech</li>
+        <li>Ollama with configured Gemma model</li>
+        <li>Website and media shortcuts</li>
+        <li>System status and desktop actions</li>
+      </ul>
+      <a href="https://github.com/Armaan-2005/Smarty---AI-Voice-Assistant"><strong>View repository →</strong></a>
+    </td>
+  </tr>
 </table>
-```
 
-------------------------------------------------------------------------
+<p align="center">
+  <a href="https://github.com/Armaan-2005?tab=repositories"><strong>Explore all my repositories →</strong></a>
+</p>
 
-## Technical Skills
+---
+
+## 🧩 What I've Practised Through These Projects
+
+- **Infrastructure as Code:** Terraform configuration and S3 remote state.
+- **AWS infrastructure:** EC2, VPC networking, security groups, ALB, RDS, S3, and Lambda.
+- **Serverless automation:** S3 event-driven Lambda workflows and Python image processing.
+- **CI/CD automation:** Jenkins pipeline stages for Terraform and Docker workflows.
+- **Containerization:** Docker image builds and publishing to Docker Hub.
+- **Web hosting:** Serving HTML with Apache2 or Nginx.
+- **Python application development:** Speech recognition, text-to-speech, local AI integration, and Pillow-based image processing.
+
+---
+
+## 🧰 Technical Skills
 
 ### Cloud and Infrastructure
-
-```{=html}
 <p>
-```
-`<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS"/>`{=html}
-`<img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>`{=html}
-`<img src="https://img.shields.io/badge/EC2%20%7C%20VPC%20%7C%20RDS%20%7C%20S3-AWS%20Services-orange?style=flat-square" alt="AWS services"/>`{=html}
-`<img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" alt="AWS Lambda"/>`{=html}
-```{=html}
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
+  <img src="https://img.shields.io/badge/EC2%20%7C%20VPC%20%7C%20RDS%20%7C%20S3-AWS%20Services-orange?style=flat-square" alt="AWS services"/>
+  <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" alt="AWS Lambda"/>
 </p>
-```
+
 ### CI/CD and Containers
-
-```{=html}
 <p>
-```
-`<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins"/>`{=html}
-`<img src="https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI/CD"/>`{=html}
-`<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>`{=html}
-`<img src="https://img.shields.io/badge/Docker%20Hub-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Hub"/>`{=html}
-```{=html}
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins"/>
+  <img src="https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI/CD"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Docker%20Hub-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Hub"/>
 </p>
-```
-### Linux, Monitoring, and Automation
 
-```{=html}
+### Linux, Monitoring and Automation
 <p>
-```
-`<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>`{=html}
-`<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"/>`{=html}
-`<img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible"/>`{=html}
-`<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"/>`{=html}
-`<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/>`{=html}
-`<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>`{=html}
-```{=html}
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"/>
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible"/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"/>
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
 </p>
-```
+
 ### Programming and Web
-
-```{=html}
 <p>
-```
-`<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>`{=html}
-`<img src="https://img.shields.io/badge/Pillow-Image_Processing-green?style=flat-square" alt="Pillow"/>`{=html}
-`<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>`{=html}
-`<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>`{=html}
-`<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>`{=html}
-`<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>`{=html}
-```{=html}
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Pillow-Image_Processing-green?style=flat-square" alt="Pillow"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
-```
 
-------------------------------------------------------------------------
+---
 
-## Certifications and Courses
+## 📜 Certifications
 
--   AWS Certified Cloud Practitioner
--   SWAYAM--NPTEL --- Cloud Computing
--   SWAYAM--NPTEL --- Data Science in Python
--   SWAYAM--NPTEL --- Data Mining
--   Simplilearn --- Microsoft Excel
--   Providence College --- ICETCS-2025
+- SWAYAM–NPTEL — Cloud Computing
+- SWAYAM–NPTEL — Data Science in Python
+- SWAYAM–NPTEL — Data Mining
+- Simplilearn — Microsoft Excel
+- Providence College — ICETCS-2025
 
-------------------------------------------------------------------------
+---
 
-## GitHub Activity
+## 📈 GitHub Activity
 
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=Armaan-2005&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics"/>`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Armaan-2005&layout=compact&hide_border=true" alt="Most used languages"/>`{=html}
-:::
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Armaan-2005&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Armaan-2005&layout=compact&hide_border=true" alt="Most used languages"/>
+</div>
 
-------------------------------------------------------------------------
+---
 
-## Connect
+## 📬 Connect With Me
 
-```{=html}
 <p>
-```
-`<a href="https://www.linkedin.com/in/mohammed-armaan-bakshi-83429836b/">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>`{=html}
-`</a>`{=html} `<a href="mailto:mohammedarmaanbakshi@gmail.com">`{=html}
-`<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>`{=html}
-`</a>`{=html}
-`<a href="https://www.instagram.com/mohd_armaan_bakshi/">`{=html}
-`<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>`{=html}
-`</a>`{=html}
-```{=html}
+  <a href="https://www.linkedin.com/in/mohammed-armaan-bakshi-83429836b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:mohammedarmaanbakshi@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.instagram.com/mohd_armaan_bakshi/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
 </p>
-```
-::: {align="center"}
-**Building practical projects, automating infrastructure, and growing in
-cloud and DevOps.**
-:::
+
+<div align="center">
+
+**Building practical projects. Automating infrastructure. Growing in DevOps. 🚀**
+
+</div>
