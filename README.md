@@ -26,13 +26,12 @@ I build hands-on projects around cloud infrastructure, automation, containers, a
 
 ## 👨‍💻 About Me
 
-- 🧑‍🏫 **DevOps Trainer at Career Ladder**
 - ☁️ Focused on **AWS, Terraform, CI/CD, Docker, and Linux**.
 - 🛠️ Build and document hands-on projects involving cloud infrastructure and deployment workflows.
 - 📦 Practise container image builds and publishing with Docker and Docker Hub.
 - 🐍 Develop Python projects, including an AI voice assistant and AWS image-processing automation.
 - 📊 Explore infrastructure monitoring with Prometheus, Grafana, and AWS CloudWatch.
-- ☸️ Currently learning **Kubernetes**.
+- ☸️ Currently learning **Kubernetes and Helm**.
 - 🎯 Working toward a DevOps Engineer role by strengthening practical cloud and automation skills.
 
 📍 Coimbatore, Tamil Nadu, India  
@@ -40,14 +39,27 @@ I build hands-on projects around cloud infrastructure, automation, containers, a
 
 ---
 
-## 🚀 Projects I've Built
+## Projects I've Built
 
 Projects below link to repositories I have shared. The summaries focus on the components and workflows used—without claiming production-scale deployments or invented outcomes.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-  <h3>☁️ Three-Tier AWS Application</h3>
+  <h3> Monitoring Stack For AWS Infrastructure</h3>
+  <p>Terraform-based AWS Infrastructure for Monitoring with Prometheus and Grafana.</p>
+  <ul>
+    <li>First Instance serving as the target server for providing metrics</li>
+    <li>Second Instance serving as the monitoring system which uses both Prometheus and Grafana</li>
+    <li>Prometheus collects and stores the metrics, Grafana Displays the metrics in customizable dashboards</li>
+    <li>VPC, subnets, and security groups</li>
+    <li>S3 remote backend for Terraform state</li>
+    <li>Jenkins pipeline for Terraform operations</li>
+  </ul>
+  <a href="https://github.com/Armaan-2005/Monitoring-Stack-Automation-AWS.git"><strong>View repository →</strong></a>
+</td>
+    <td width="50%" valign="top">
+  <h3>Three-Tier AWS Application</h3>
   <p>Terraform-based AWS infrastructure featuring a load balancing tier, web/application tier, and managed database tier.</p>
   <ul>
     <li>Application Load Balancer for distributing incoming traffic</li>
@@ -60,7 +72,7 @@ Projects below link to repositories I have shared. The summaries focus on the co
   <a href="https://github.com/Armaan-2005/2-tier-application"><strong>View repository →</strong></a>
 </td>
     <td width="50%" valign="top">
-      <h3>🐳 Website Automation</h3>
+      <h3> Website Automation</h3>
       <p>Website deployment and infrastructure automation using Docker, Terraform, Jenkins, and AWS.</p>
       <ul>
         <li>HTML website served by Nginx in a Docker container</li>
@@ -74,7 +86,7 @@ Projects below link to repositories I have shared. The summaries focus on the co
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🖼️ Image Resizer Automation</h3>
+      <h3> Image Resizer Automation</h3>
       <p>Event-driven image processing workflow using AWS S3, Lambda, Python, and Pillow.</p>
       <ul>
         <li>Source S3 bucket receives image uploads</li>
@@ -86,7 +98,7 @@ Projects below link to repositories I have shared. The summaries focus on the co
       <a href="https://github.com/Armaan-2005/Image-Resizer-Automation"><strong>View repository →</strong></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 Smarty — AI Voice Assistant</h3>
+      <h3> Smarty — AI Voice Assistant</h3>
       <p>Python desktop voice assistant combining speech interaction, a local AI model, and desktop automation.</p>
       <ul>
         <li>Speech recognition and text-to-speech</li>
